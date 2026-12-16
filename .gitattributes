@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.R text
+*.Rd text
+*.cpp text
+*.md text
+*.yaml text

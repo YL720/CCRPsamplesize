@@ -1,0 +1,29 @@
+Package: CCRPsamplesize
+Type: Package
+Title: Sample Size for Risk Prediction Models under Case-Cohort Sampling
+Version: 0.5.0.9000
+Authors@R: person("Yangfan", "Li", email = "yangfan.li@dph.ox.ac.uk",
+                  role = c("aut", "cre"))
+Description: Subcohort sizes for developing and for externally validating a
+    clinical risk prediction model when the expensive predictors are measured
+    in a case-cohort sample of a cohort: the classic design (all cases and a
+    simple random subcohort, Prentice 1986, <doi:10.1093/biomet/73.1.1>),
+    stratified subcohort sampling (Borgan et al. 2000,
+    <doi:10.1023/A:1009661900674>) and the generalised design in which only a
+    fraction of the cases is measured (Cai and Zeng 2007,
+    <doi:10.1111/j.1541-0420.2007.00838.x>). For development, the design is
+    simulated with design-weighted fitting and the subcohort size is found at
+    which the probability that the calibration slope lies in a band reaches a
+    target, extending the framework of Riley et al. (2026). For validation,
+    the variance of each performance measure (observed/expected ratio,
+    calibration slope, C statistic, standardised net benefit) is split into a
+    full-cohort part and a part due to subsampling. Sizes are given in closed
+    form for a target confidence-interval width and by simulation for the
+    probability that a single study's interval is within the target.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Imports: stats, survival, parallel, Rcpp
+LinkingTo: Rcpp
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.1

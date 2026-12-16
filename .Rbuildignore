@@ -1,0 +1,14 @@
+^\.git(hub|ignore|attributes)?$
+^\.Rbuildignore$
+^\.Rproj\.user$
+^.*\.Rproj$
+^\.R(environ|profile|history|Data).*$
+^\.env.*$
+^\.devlib.*$
+^\.vscode$
+^\.idea$
+^(dev|local|private|data|data-raw|scratch|results|output|tmp|renv)$
+^.*\.(rds|rda|RData|csv|tsv|xls|xlsx|sav|dta|sas7bdat|parquet|feather|fst|qs|log|Rout|sqlite|db|docx|pptx|zip|tar\.gz|pem|key)$
+^.*\.Rcheck$
+^LICENSE\.md$
+^README\.md$
